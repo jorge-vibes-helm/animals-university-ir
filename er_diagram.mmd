@@ -1,0 +1,21 @@
+erDiagram
+    dim_student ||--o{ fact_admission_application : submits
+    dim_term ||--o{ fact_admission_application : targets
+    dim_program ||--o{ fact_admission_application : intended_for
+
+    dim_student ||--o{ fact_course_registration : registers
+    dim_section ||--o{ fact_course_registration : contains
+    dim_term ||--o{ fact_course_registration : occurs_in
+
+    dim_course ||--o{ dim_section : scheduled_as
+    dim_term ||--o{ dim_section : offers
+
+    dim_student ||--o{ fact_student_account_transaction : posts
+    dim_term ||--o{ fact_student_account_transaction : posted_in
+
+    dim_student ||--o{ fact_term_student_finance_summary : summarized_in
+    dim_term ||--o{ fact_term_student_finance_summary : summarized_for
+
+    dim_student ||--o{ fact_degree_application : applies_for_degree
+    dim_program ||--o{ fact_degree_application : seeks
+    dim_term ||--o{ fact_degree_application : graduates_in

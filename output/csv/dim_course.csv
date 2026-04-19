@@ -1,0 +1,141 @@
+course_id,subject,course_number,course_title,course_level,credit_hours
+1,MAT,425,Mathematics Analysis,400,3
+2,SOC,139,Sociology Foundations,100,3
+3,ENG,105,English Research Methods,100,4
+4,ENG,130,English Principles,100,4
+5,NUR,429,Nursing Seminar,400,2
+6,MKT,236,Marketing Seminar,200,4
+7,MUS,137,Music Seminar,100,4
+8,NUR,102,Nursing Seminar,100,3
+9,ART,113,Art Foundations,100,2
+10,SOC,245,Sociology Principles,200,3
+11,CSC,346,Computer Science Capstone,300,2
+12,HIS,143,History Seminar,100,3
+13,MGT,214,Management Foundations,200,1
+14,CSC,135,Computer Science Foundations,100,3
+15,ART,224,Art Foundations,200,3
+16,MUS,128,Music Research Methods,100,3
+17,EGR,243,Engineering Seminar,200,3
+18,NUR,301,Nursing Capstone,300,1
+19,ART,223,Art Capstone,200,3
+20,MGT,338,Management Principles,300,3
+21,ENG,132,English Capstone,100,2
+22,SOC,139,Sociology Foundations,100,1
+23,SOC,412,Sociology Principles,400,3
+24,MUS,444,Music Seminar,400,3
+25,ACC,228,Accounting Seminar,200,3
+26,HIS,114,History Analysis,100,4
+27,BIO,130,Biology Analysis,100,2
+28,FIN,229,Finance Capstone,200,3
+29,MGT,448,Management Analysis,400,3
+30,MAT,114,Mathematics Analysis,100,3
+31,PHL,218,Public Health Capstone,200,4
+32,NUR,238,Nursing Applications,200,3
+33,ART,311,Art Seminar,300,3
+34,SOC,213,Sociology Analysis,200,3
+35,EGR,236,Engineering Capstone,200,1
+36,FIN,131,Finance Applications,100,4
+37,SOC,315,Sociology Seminar,300,3
+38,ACC,246,Accounting Research Methods,200,3
+39,BIO,144,Biology Principles,100,3
+40,PHL,424,Public Health Principles,400,4
+41,MUS,125,Music Applications,100,4
+42,PSY,414,Psychology Research Methods,400,3
+43,PHL,238,Public Health Applications,200,3
+44,CSC,222,Computer Science Principles,200,2
+45,ART,448,Art Capstone,400,2
+46,SOC,133,Sociology Foundations,100,4
+47,PSY,416,Psychology Analysis,400,4
+48,PSY,410,Psychology Principles,400,3
+49,EGR,220,Engineering Applications,200,3
+50,EGR,426,Engineering Principles,400,3
+51,NUR,222,Nursing Applications,200,3
+52,NUR,327,Nursing Applications,300,3
+53,MGT,220,Management Applications,200,3
+54,ART,348,Art Foundations,300,4
+55,MUS,341,Music Seminar,300,3
+56,MKT,114,Marketing Capstone,100,3
+57,PHL,134,Public Health Principles,100,2
+58,EGR,209,Engineering Seminar,200,3
+59,BIO,215,Biology Analysis,200,3
+60,CSC,138,Computer Science Capstone,100,3
+61,ENG,330,English Applications,300,4
+62,PHL,407,Public Health Analysis,400,3
+63,ACC,447,Accounting Capstone,400,3
+64,MGT,517,Management Capstone,500,3
+65,MAT,136,Mathematics Seminar,100,4
+66,CSC,121,Computer Science Analysis,100,3
+67,EGR,232,Engineering Applications,200,2
+68,PSY,422,Psychology Analysis,400,3
+69,BIO,248,Biology Research Methods,200,1
+70,PHL,125,Public Health Analysis,100,3
+71,EGR,302,Engineering Capstone,300,4
+72,SOC,129,Sociology Research Methods,100,4
+73,BIO,210,Biology Research Methods,200,3
+74,MKT,308,Marketing Applications,300,3
+75,MAT,238,Mathematics Analysis,200,3
+76,MAT,414,Mathematics Seminar,400,3
+77,HIS,309,History Foundations,300,3
+78,BIO,325,Biology Research Methods,300,3
+79,BIO,448,Biology Research Methods,400,3
+80,NUR,118,Nursing Seminar,100,3
+81,FIN,322,Finance Applications,300,3
+82,PSY,147,Psychology Research Methods,100,3
+83,PSY,309,Psychology Research Methods,300,3
+84,BIO,211,Biology Principles,200,1
+85,ACC,133,Accounting Foundations,100,4
+86,NUR,104,Nursing Applications,100,2
+87,MGT,241,Management Research Methods,200,3
+88,EGR,132,Engineering Research Methods,100,3
+89,NUR,223,Nursing Foundations,200,4
+90,CSC,323,Computer Science Research Methods,300,3
+91,MAT,316,Mathematics Foundations,300,3
+92,ENG,235,English Research Methods,200,1
+93,MGT,220,Management Research Methods,200,2
+94,BIO,403,Biology Foundations,400,3
+95,CSC,308,Computer Science Capstone,300,3
+96,CSC,243,Computer Science Analysis,200,4
+97,ART,213,Art Seminar,200,3
+98,MAT,308,Mathematics Research Methods,300,3
+99,CSC,410,Computer Science Research Methods,400,3
+100,PSY,114,Psychology Analysis,100,1
+101,ART,211,Art Research Methods,200,3
+102,MKT,331,Marketing Analysis,300,3
+103,BIO,204,Biology Seminar,200,3
+104,ENG,347,English Applications,300,4
+105,ACC,237,Accounting Analysis,200,4
+106,CSC,203,Computer Science Seminar,200,4
+107,ENG,249,English Seminar,200,3
+108,PHL,238,Public Health Research Methods,200,3
+109,HIS,244,History Foundations,200,3
+110,EGR,147,Engineering Foundations,100,2
+111,MGT,542,Management Applications,500,3
+112,PSY,118,Psychology Seminar,100,3
+113,MKT,427,Marketing Capstone,400,1
+114,BIO,308,Biology Analysis,300,2
+115,ENG,349,English Research Methods,300,4
+116,PSY,204,Psychology Research Methods,200,1
+117,MAT,140,Mathematics Applications,100,4
+118,PHL,247,Public Health Foundations,200,3
+119,EGR,434,Engineering Research Methods,400,3
+120,MKT,108,Marketing Capstone,100,4
+121,NUR,445,Nursing Principles,400,4
+122,SOC,306,Sociology Principles,300,3
+123,MKT,311,Marketing Analysis,300,4
+124,HIS,237,History Research Methods,200,3
+125,CSC,311,Computer Science Seminar,300,1
+126,MKT,129,Marketing Analysis,100,2
+127,PSY,405,Psychology Research Methods,400,4
+128,CSC,518,Computer Science Seminar,500,3
+129,ART,148,Art Capstone,100,4
+130,BIO,138,Biology Research Methods,100,4
+131,NUR,129,Nursing Research Methods,100,3
+132,SOC,224,Sociology Research Methods,200,3
+133,SOC,317,Sociology Analysis,300,3
+134,ENG,316,English Applications,300,3
+135,PSY,218,Psychology Research Methods,200,3
+136,ART,317,Art Seminar,300,3
+137,ACC,207,Accounting Seminar,200,1
+138,HIS,132,History Seminar,100,3
+139,MKT,235,Marketing Analysis,200,4
+140,NUR,120,Nursing Capstone,100,3

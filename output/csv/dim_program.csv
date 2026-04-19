@@ -1,0 +1,29 @@
+program_id,program_name,degree_level,college,department,cip_code,program_modality
+1,Bachelor of Biology,bachelor,Arts and Sciences,Biology,101002,hybrid
+2,Master of English,master,Arts and Sciences,English,101003,hybrid
+3,Bachelor of History,bachelor,Arts and Sciences,History,101004,hybrid
+4,Bachelor of Mathematics,bachelor,Arts and Sciences,Mathematics,101005,in_person
+5,Bachelor of Psychology,bachelor,Arts and Sciences,Psychology,101006,hybrid
+6,Bachelor of Sociology,bachelor,Arts and Sciences,Sociology,101007,online
+7,Bachelor of Accounting,bachelor,Business,Accounting,101008,in_person
+8,Master of Finance,master,Business,Finance,101009,in_person
+9,Bachelor of Management,bachelor,Business,Management,101010,in_person
+10,Associate of Marketing,associate,Business,Marketing,101011,online
+11,Bachelor of Analytics,bachelor,Business,Analytics,101012,hybrid
+12,Bachelor of Curriculum,bachelor,Education,Curriculum,101013,in_person
+13,Associate of Leadership,associate,Education,Leadership,101014,hybrid
+14,Bachelor of Early Childhood,bachelor,Education,Early Childhood,101015,in_person
+15,Associate of Computer Science,associate,Engineering,Computer Science,101016,in_person
+16,Associate of Electrical Engineering,associate,Engineering,Electrical Engineering,101017,in_person
+17,Bachelor of Mechanical Engineering,bachelor,Engineering,Mechanical Engineering,101018,in_person
+18,Associate of Nursing,associate,Health Professions,Nursing,101019,online
+19,Bachelor of Public Health,bachelor,Health Professions,Public Health,101020,in_person
+20,Master of Health Administration,master,Health Professions,Health Administration,101021,in_person
+21,Associate of Music,associate,Fine Arts,Music,101022,hybrid
+22,Bachelor of Studio Art,bachelor,Fine Arts,Studio Art,101023,hybrid
+23,Bachelor of Digital Media,bachelor,Fine Arts,Digital Media,101024,in_person
+24,Bachelor of Interdisciplinary Studies 24,bachelor,University College,Interdisciplinary Studies,101025,hybrid
+25,Bachelor of Interdisciplinary Studies 25,bachelor,University College,Interdisciplinary Studies,101026,hybrid
+26,Bachelor of Interdisciplinary Studies 26,bachelor,University College,Interdisciplinary Studies,101027,hybrid
+27,Bachelor of Interdisciplinary Studies 27,bachelor,University College,Interdisciplinary Studies,101028,hybrid
+28,Bachelor of Interdisciplinary Studies 28,bachelor,University College,Interdisciplinary Studies,101029,hybrid
